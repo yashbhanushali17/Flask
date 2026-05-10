@@ -1,0 +1,14 @@
+{%extends "base.html"%}
+
+{%block title%} feedback page {%endblock%}
+
+{%block content%}
+<h2> send us feedback</h2>
+<form action="/feedback" method="POST">
+    <span>username : </span>
+    <input type="text" name="username" id="username" placeholder="enter name"><br>
+    <span>message : </span>
+    <textarea name="msg" id="msg" placeholder="enter your message"></textarea> <br>
+    <button type="submit" id="button">submit</button>
+</form>
+{%endblock%}

@@ -1,0 +1,8 @@
+#here we will put structure of flask app that how professional app divided in flask
+the structure shown in folder as well 
+1st there is app folder in which there will be __init__.py file
+
+    flask app
+   ___|____________
+  |                |
+__init__.py      run.py

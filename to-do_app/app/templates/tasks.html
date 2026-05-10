@@ -1,0 +1,52 @@
+{%extends 'base.html' %}
+{%block title%}tasks{% endblock %}
+{%block content %}
+<div class="task-box">
+    <h2>Your Tasks</h2>
+    <form action="{{url_for('task.add_tasks')}}" method="POST" class="task-form">
+    <input type="text"name="title" placeholder="new task" required>
+    <button type="submit" class="btn">Add Task</button>
+</form>
+    {%if tasks%}
+
+
+    <form action="{{url_for('task.clear_tasks')}}" method="POST">
+
+        <button type="submit" class="btn btn-clear">Clear All Tasks</button>
+    </form>
+    <br>
+    <table class="task_table">
+        <thead>
+            <tr>
+                <th>Task No</th>
+                <th>Task</th>
+                <th>Status</th>
+                <th>Change</th>
+            </tr>
+        </thead>
+        <tbody>
+            {%for task in tasks%}
+            <tr>
+                <td>{{loop.index}}</td>
+                <td>{{task.title}}</td>
+                <td><span class="badge {{task.status|lower}}">{{task.status}}
+                </span></td>
+                <td>
+                    <div class="action-button">
+                                            <form action="{{url_for('task.toggle_status',task_id=task.id)}}" method="POST">
+                        <button type="submit" class="btn-small">next</button>
+                    </form>
+                    <form action="{{url_for('task.delete_task',task_id=task.id)}}" method="POST">
+                        <button type="submit" class="btn-del">delete</button>
+                    </form>
+                    </div>
+                </td>
+            </tr>
+            {%endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p>no task yet .add one above</p>
+    {% endif %}
+</div>
+{% endblock %}

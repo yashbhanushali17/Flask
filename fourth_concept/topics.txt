@@ -1,0 +1,43 @@
+ 
+ 1st topic
+
+    manual from handling using request.from
+
+    for example there is blog page where after writing  blog u give a form to user as feedback form that user fill it flask process it and get user to thank u page and in thank u page a custom msg will be there
+ 
+    we done this manaul form handling with flask with a example of filling form and get thank u page
+
+2nd topic
+
+    flash messages 
+
+        flash message is type of msg which appear for once after compliton of a task
+
+        for  example :
+            when u get rs from atm u get flash msg transaction successfull
+
+        flash() +get_flashed_message()
+
+        in python its easy :
+
+        u just need to use
+        flash("message u want ")
+
+        but with html its need some work 
+
+        we need to use with in block
+
+            {%with message=get_flashed_message()%}
+
+
+        we can run loop for more message
+        {%for msg in message%}
+        <p>{{msg}}</p>
+
+3 flask wtf 
+
+        it is an built in flask extension which helps to apply validation in form its automatically validates
+
+        we can use classes in python we dont have to write code on mix way of python+html
+
+        

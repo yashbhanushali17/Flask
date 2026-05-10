@@ -1,0 +1,1 @@
+#model folder storeds table sturcture code of all py files like all py files will carry some data to stoerd in database that database code will be here in this folder

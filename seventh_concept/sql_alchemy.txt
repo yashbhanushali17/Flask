@@ -1,0 +1,9 @@
+#here its lib of python where more easier and shorter to use
+
+sql alchemy =orm(object relational mapper)
+
+object=python classes
+relational=database tables
+mapper=transalte between python and sql
+
+here u can write python code for create table which is eaiser instead of quaries

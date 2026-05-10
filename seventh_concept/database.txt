@@ -1,0 +1,12 @@
+here  we gonna learn how to connect our files with database to store the data and retrive data from it
+we gonna learn sql light.
+
+sql light is file based engine it comes builtin with python 
+
+it is good for small and medium level of flask apps
+
+sql lite is good for beginner coz no need of setup easy to use and easily for pratice 
+
+disadvantages of sql lite :
+
+in big companies this not use coz its for small or medium apps cant control huge traffic

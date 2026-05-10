@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>student profile</title>
+</head>
+<body>
+    <h1>hello , {{ name }}</h1>
+
+    {%if  is_topper%}
+    <p>you are topper</p>
+    {%else%}
+    <p>u need to work hard</p>
+    {%endif%}
+    <h3>subjects enrolled : </h3>
+    <ul>
+        {%for subject in subjects%}
+        <li>{{ subject }}</li>
+        {%endfor%}
+    </ul>
+</body>
+</html>

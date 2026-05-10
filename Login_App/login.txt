@@ -1,0 +1,17 @@
+here this is details that what will be in our login page
+
+    we will accept username and pass
+
+    we will store those data in session
+
+    we will redirect user to new welcome page and that page we will have logout button there 
+    for logout.
+
+    at first we need to setup our venv for project where we will to install required lib 
+
+
+
+
+     python -m venv venv  - use for create venv
+
+     venv\scripts\activate - for activate venev

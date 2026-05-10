@@ -1,0 +1,27 @@
+Jinja2 is a template engine for Python that allows you to write HTML pages with dynamic content using Python-like syntax.
+
+
+how we can use jinja in html
+
+    1 python values
+
+        {{variable}} we can get python variables here like name 
+
+        {{ name }}
+
+        like this:
+            <p>welcome , {{ name }} </p>
+
+    2 conditionals
+    
+        {% if %}...logic {% endif %} we can use when we wannna show content base on some condition
+
+        like 
+            {% if is_topperr %}
+                <p>ure topper</p>
+
+            {%else%}
+            <p> u need to work hard</p>
+            {%endif%}
+
+    3 is loop 

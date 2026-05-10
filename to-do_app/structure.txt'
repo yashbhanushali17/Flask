@@ -1,0 +1,57 @@
+here we are making a to do list app with the features of login and logout 
+
+features :
+
+        user login
+        user logout
+        create task
+        view task
+        update task
+
+technologies :
+
+        flask
+        sqlite
+        sqlAlchemy
+        flask -wtf
+        jinja2
+        flask-login
+
+structure 
+
+todo-app/
+|---run.py      #start the app
+|---app/
+     |--__init__.py  #App factory ,db setup
+     |--models.py    #database model (User ,Task)
+     |--routes/
+     |     |--__init__.py
+     |     |--auth.py  #login,logout routes
+     |     |--tasks.py #add,update,delete,view tasks
+     |
+     |--templates/
+     |      |--base.html
+     |      |login.html
+     |      |--register.html
+     |      |--task.html
+     |
+     |-- static/
+            |--css/
+                |-- style.css
+            |--js/
+                |--script.js
+            |--images/
+                |--images,logos
+
+
+
+#now how the making of app flows those steps are given below:
+
+1 define app features
+2 project structure
+3 app setup >init file of app 
+4 models preparation
+5 routes
+6 html
+7 css design
+8 database init will be intialized

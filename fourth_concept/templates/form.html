@@ -1,0 +1,12 @@
+{%extends "base.html"%}
+
+{%block title%} form page {%endblock%}
+
+{%block content%}
+<h2> send us feedback</h2>
+<form action="/" method="POST">
+    <span>username : </span>
+    <input type="text" name="username" id="username" placeholder="enter name"><br>
+    <button type="submit" id="button">submit</button>
+</form>
+{%endblock%}

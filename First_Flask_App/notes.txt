@@ -1,0 +1,77 @@
+-> first flask app explaination
+
+    1) from flask import Flask
+        → Imports Flask library to create web applications.
+
+    2) app = Flask(__name__)
+        → Creates the Flask app object and tells Flask where the main file is located.
+
+    3) @app.route("/")
+        → Creates the homepage URL ( / ).
+
+    4) def home():
+        → Defines the function that runs when the homepage is opened.
+
+    5) return "Hello, Flask!"
+        → Sends text/output to the browser.
+
+
+-> HTTP methods -GET /POST
+
+    1) GET
+        Definition:
+            GET is used to get (take) data from the server.
+
+        Easy Way:
+            👉 “Give me information.” 
+
+            means user just get data from server not giving any data like user just visit page
+
+    2) POST
+
+        Definition:
+            POST is used to send data to the server.
+
+        Easy Way:
+            👉 “Here is my information. Save it.”
+
+        Example:
+            Logging in, signing up 
+
+
+
+-> core objects :
+
+    1 request :
+
+            read what user sends to server
+    
+    2 response :
+            send something back to user
+
+    3 redirect :
+            redirect user to some another page
+
+    4 url_for:
+            build a dynamic route from function name 
+        
+    
+    Example:
+
+            from flask import Flask, url_for
+
+            app = Flask(__name__)
+
+            @app.route("/")
+            def home():
+                return f'<a href="{url_for("login")}">Go to Login</a>'
+
+            @app.route("/login")
+            def login():
+                return "This is Login Page"
+
+    5 session:
+
+        it will store the data of user across the pages till session is on.
+
+        
